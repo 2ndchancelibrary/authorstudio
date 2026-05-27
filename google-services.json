@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "589017019512",
+    "project_id": "library-manager-ac87f",
+    "storage_bucket": "library-manager-ac87f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:589017019512:android:f5aa68a85ae0fa92cbe98d",
+        "android_client_info": {
+          "package_name": "com.library.manager"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "589017019512-gc6lpvgj877pd0g91q5kvkgovsbkr70g.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBxm6kTLXnoi74O3eL5kClitWwh6qWc2xI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "589017019512-gc6lpvgj877pd0g91q5kvkgovsbkr70g.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
